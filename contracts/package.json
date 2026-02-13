@@ -1,0 +1,15 @@
+{
+  "name": "vc-registry-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for VC Registry",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "node": "hardhat node"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.4"
+  }
+}
