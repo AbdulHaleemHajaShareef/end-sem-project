@@ -1,0 +1,9 @@
+{
+  "role": "issuer",
+  "description": "This is a sample wallet file. Generate a real one using: node scripts/generate-wallet.js",
+  "address": "0x0000000000000000000000000000000000000000",
+  "privateKey": "REPLACE_WITH_GENERATED_PRIVATE_KEY",
+  "mnemonic": "REPLACE WITH GENERATED MNEMONIC PHRASE",
+  "createdAt": "2024-01-01T00:00:00.000Z",
+  "warning": "⚠️ NEVER commit real private keys to version control!"
+}

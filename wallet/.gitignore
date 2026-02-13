@@ -1,0 +1,13 @@
+# Wallet Storage
+*.json
+!issuer-wallet.example.json
+
+# Security - Never commit private keys!
+*.key
+*.pem
+.env
+.env.local
+.env.production
+
+# Private keys and mnemonics
+issuer-wallet.json
